@@ -1,0 +1,17 @@
+{
+  "SourceInstance": "ServerA\\InstA",
+  "TargetType": "EC2",
+  "TargetInstance":"ServerB\\InstB",
+  "TargetAuthentication": "Windows",
+  "BackupDirectory": "\\\\backupserver\\sqlbackups\\",
+  "BackupReadDirectory": "\\\\backupserver\\sqlbackups\\",
+  "TargetBackupDirectory": "\\\\backupserver\\sqlbackups\\",
+  "TargetDataDirectory": "G:\\SQL_Data",
+  "TargetLogDirectory": "L:\\SQL_Log",
+  "MigrationId": "LegacyToEc2_03",
+  "WorkingDirectory": ".\\MigrationWork",
+  "PollSeconds": 30,
+  "RestoreTimeoutHours": 24,
+   "PreapprovedSysadminGroups": ["DomainA\\group"]
+}
+

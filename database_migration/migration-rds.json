@@ -1,0 +1,19 @@
+{
+  "SourceInstance": "ServerA\\InstA",
+  "TargetType": "RDS",
+  "TargetInstance": "xxxxxx.us-east-1.rds.amazonaws.com",
+  "TargetAuthentication": "Sql",
+  "BackupDirectory": "\\\\backupserver\\sqlbackups\\",
+  "BackupReadDirectory": "\\\\backupserver\\sqlbackups\\",
+  "Bucket": "xxxxxx-dev-db-rds-backup-bucket-xxxxx",
+  "Region": "us-east-1",
+  "MigrationId": "LegacyToRds01",
+  "WorkingDirectory": ".\\MigrationWork",
+  "PollSeconds": 30,
+  "RestoreTimeoutHours": 24,
+   "ApplyRdsDbaPermissionProfile": true	,
+   "PreapprovedSysadminGroups": [
+  "DomainA\\Group"
+  
+]
+}
